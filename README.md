@@ -6,9 +6,29 @@ The Agentic Web Community Group incubates Web platform technologies that enable 
 
 This README describes working practices, not additional charter requirements. The group may revise these practices using its ordinary decision process. The charter and applicable W3C policies take precedence.
 
+## Status
+
+The group launched on 8 December 2026 and is in its formation stage. The [charter](CGCharter.md) and this operating guidance are drafts under review by the group. Chairs: Heather Flanagan, Yoav Weiss, and Liad Yosef.
+
 ## Participate
 
-To participate, join the group from its [Community Group page](https://www.w3.org/community/awcg/), which also links to the group's mailing list. Meeting details will be announced on the mailing list. Technical discussion takes place in public GitHub issues and pull requests. Join the Community Group and agree to the applicable [Community Contributor License Agreement](https://www.w3.org/community/about/process/cla/) before making substantive specification contributions. Each repository's CONTRIBUTING and LICENSE files provide further instructions.
+- **Join the group:** https://www.w3.org/community/awcg/join
+- **Mailing list:** public-awcg@w3.org ([archive](https://lists.w3.org/Archives/Public/public-awcg/))
+- **Meetings:** see [meetings/](meetings/) and the [W3C group calendar](https://www.w3.org/groups/cg/awcg/calendar/)
+- **IRC:** [#awcg on irc.w3.org](irc://irc.w3.org/#awcg)
+- The [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/) applies to all participation.
+
+Technical discussion takes place in public GitHub issues and pull requests. Join the Community Group and agree to the applicable [Community Contributor License Agreement](https://www.w3.org/community/about/process/cla/) before making substantive specification contributions. Each repository's CONTRIBUTING and LICENSE files provide further instructions.
+
+## Repository structure
+
+| File / Folder | Contents |
+|---|---|
+| [`CGCharter.md`](CGCharter.md) | Community Group charter |
+| `README.md` | This file: the group's operating guidance |
+| [`meetings/`](meetings/) | Meeting schedule, agendas, minutes, and templates |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md), [`LICENSE.md`](LICENSE.md) | W3C CG contribution and licensing terms required by the charter |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | W3C Code of Conduct |
 
 ## Propose an incubation topic
 
