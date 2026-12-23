@@ -60,11 +60,14 @@ As an idea develops, maintain an explainer appropriate to its complexity. The [T
 ## Proposed approach and examples
 ## Alternatives considered
 ## Architectural, accessibility, internationalization, privacy, security, and user agency considerations
+## Adoption incentives and fallback considerations
 ## Implementation and testing considerations
 ## Open questions and dependencies
 ```
 
 Explain the observable Web platform behavior and affected parties. Where relevant, distinguish the agent, user agent, Web application, and user; identify trust boundaries and authority to act. Document alternatives and trade-offs, including the option of not introducing a new Web platform capability.
+
+Address implementation and adoption incentives across affected parties, noting where their interests differ. Describe how the proposal behaves under partial adoption or nonparticipation, including where alternative interaction mechanisms are available and the implications when no equivalent fallback exists.
 
 ## Incubate and experiment
 
