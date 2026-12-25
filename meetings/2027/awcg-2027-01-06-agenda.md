@@ -39,7 +39,7 @@ Confirm the agenda. Additional items can be raised under Any Other Business.
 
 ### 4.2 [Topic]
 
-- Links: [Agent Interaction Measurement](https://github.com/WICG/agent-interaction-measurement/blob/main/README.md)
+- Links: [Agent Interaction Measurement](https://github.com/WICG/agent-interaction-measurement/blob/main/README.md), [draft of the `tool-call` entry](https://github.com/WICG/agent-interaction-measurement/pull/5), [what it recorded on five public sites](https://adityareddy.dev/agent-interaction-timing/tool-call/)
 - Expected outcome: Proposed for incubation
 
 ### 4.2 [Topic]
